@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+lavalink/application.yml
+
+# Runtime data
+data/
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.log
+logs/
+
+# Downloaded audio server and plugins
+*.jar
+lavalink/plugins/
+lavalink/logs/
+
+# Local tooling and generated exports
+repomix-output.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
